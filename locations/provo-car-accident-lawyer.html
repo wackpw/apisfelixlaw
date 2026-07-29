@@ -133,6 +133,19 @@
   .miniform .thankyou{display:none;text-align:center;padding:16px 0}
   .miniform .thankyou h3{color:var(--navy)}
 </style>
+<!-- GA4: same property as homepage (G-L7LEM1WDLV); inert if the ID is malformed. -->
+<script>
+  window.AFL_GA4_ID = 'G-L7LEM1WDLV';
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    if (!/^G-[A-Z0-9]{6,12}$/.test(window.AFL_GA4_ID)) return;
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id='+window.AFL_GA4_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date()); gtag('config', window.AFL_GA4_ID);
+  })();
+</script>
 </head>
 <body>
 <div class="top"><div class="wrap"><a href="../index.html" style="font-family:'Playfair Display',serif;font-size:1.05rem">Apis Felix Law</a><a class="call" href="tel:+18889158150">Call 888.915.8150 — 24/7</a></div></div>
